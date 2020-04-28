@@ -8,21 +8,31 @@
 
 ------
 
+
+
 ## 加入社区
+
+
 
 本服务器地址：
 
 > `mc.233yun.com`
 
+
+
 国际线路：
 
-> `omg.233yun.com`
+目前已开放北美节点，后续将拓展线路
+
+> na.mc.233yun.com
+
+位于港澳台的玩家若无法直连，请尝试使用国际线路
 
 
-
-------
 
 ## 联系我们
+
+
 
 管理员邮箱:liveliaoxu2003@gmail.com
 
@@ -34,15 +44,19 @@
 
 ## 玩家群组
 
-**QQ**
+**QQ=>**
 
 **SmartStack养老社区**
 
 群号:954253243
 
-**Discord** [点我加入](https://discord.gg/paEAVtY)
+**Discord** =>
 
+**SmartStack**  [点我加入](https://discord.gg/paEAVtY)
 
+**Telegram**=>
+
+敬请期待
 
 
 
