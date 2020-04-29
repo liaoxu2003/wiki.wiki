@@ -212,7 +212,7 @@ SmartStack社区添加了一些好玩的插件供玩家游玩，具体如下
 
 ​       除了从商，还可以完成**世界工程**来获取酬劳。
 
-​       关于世界工程，将不在此页面过多叙述， 详情请前往此页面=> [WorldPlans](https://github.com/liaoxu2003/wiki/wiki/WorldPlans)
+​       关于世界工程，将不在此页面过多叙述， 详情请前往此页面=> [Projects](https://github.com/liaoxu2003/wiki/wiki/Projects)
 
 
 
