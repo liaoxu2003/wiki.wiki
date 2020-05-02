@@ -20,8 +20,8 @@
 | 创建邮箱     | `/nu mailbox create`              | 然后右键点击要用来当作收件箱的箱子来创建自己的邮箱 |
 | 删除邮箱     | `/nu mailbox remove`              | 删除自己的邮箱                                     |
 | 查看邮箱信息 | `/nu mailbox info`                | 查看自己的邮箱信息                                 |
-| 发送手中物品 | `/nu mailbox send [玩家 ID]`      | 发送手中的物品（花费 1 节操）                      |
-| 发送一箱物品 | `/nu mailbox sendchest [玩家 ID]` | 然后右键点击箱子发送一箱物品（花费 39 节操）       |
+| 发送手中物品 | `/nu mailbox send [玩家 ID]`      | 发送手中的物品                                     |
+| 发送一箱物品 | `/nu mailbox sendchest [玩家 ID]` | 然后右键点击箱子发送一箱物品                       |
 
 
 
